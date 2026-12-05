@@ -2,7 +2,7 @@
   
 ![image](https://64.media.tumblr.com/2c497bc71b9ed2ef5617b6d6d2d87a60/f83e040a6d126206-4e/s2048x3072/74422d06d86d4fc773309320c318cba6d4fff719.pnj)
 
-![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Rainbows)
+![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
 1 decor on my tree = 1 belly rub for my puppy, if you don't decor, he will explode from sadness.
 
