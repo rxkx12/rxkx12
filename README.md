@@ -16,6 +16,8 @@ w2i most of the time , always up for cuddles!!
 
 ![image](https://64.media.tumblr.com/be126ccd8498dbad6a089ab921e30b15/aafce33fd5a38367-50/s1280x1920/ef2d3bf6bc38e4eb3422f2c750d6fa2cea5bda7b.gifv)
 
-![image](https://64.media.tumblr.com/2cf020e4c06a6554c778efe84e82717a/a127c2c363dd5305-7f/s400x600/32aba9107df66714f05db48f7d075e44c2abf042.gifv)
+![image](https://i.pinimg.com/736x/9d/d2/c4/9dd2c4bcde6abf89591212309dcf3e9b.jpg)
+
+rub her belly.
 
 </div>
