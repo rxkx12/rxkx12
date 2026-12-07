@@ -4,7 +4,8 @@
 
 ![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
-1 decor on my tree = 1 belly rub for my puppy, if you don't decor, he will explode from sadness.
+1 decor on my tree = 1 belly rub for my puppy, if you don't decor, he will explode from sadness. 
+I decor back!!
 
 [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z)
 
