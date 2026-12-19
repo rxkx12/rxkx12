@@ -13,7 +13,7 @@ I decor back!!
 
 [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z)
 
-w2i most of the time , always up for cuddles!!
+w2i most of the time , always up for cuddles!! -15 dni/iwec
 
 ![image](https://64.media.tumblr.com/be126ccd8498dbad6a089ab921e30b15/aafce33fd5a38367-50/s1280x1920/ef2d3bf6bc38e4eb3422f2c750d6fa2cea5bda7b.gifv)
 
