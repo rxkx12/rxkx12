@@ -4,13 +4,11 @@
 
 ![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
-[Atabook](https://rxkx12.atabook.org/) ⊹ [Strawpage](https://rxkx12.straw.page/) ⊹ [Guns.lol](https://guns.lol/rxkx12)
-
-────────────────────────────────────────
-
 w2i most of the time , always up for cuddles!! -15 dni/iwec
 
 ships ask before interacting!!
+
+[Atabook](https://rxkx12.atabook.org/) ⊹ [Strawpage](https://rxkx12.straw.page/) ⊹ [Guns.lol](https://guns.lol/rxkx12)
 
 ![image](https://64.media.tumblr.com/be126ccd8498dbad6a089ab921e30b15/aafce33fd5a38367-50/s1280x1920/ef2d3bf6bc38e4eb3422f2c750d6fa2cea5bda7b.gifv)
 
