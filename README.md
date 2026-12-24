@@ -4,8 +4,6 @@
 
 ![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
-Thank you to everyone who wrote a message on my tree, I appreciate it all it was so cute AWWW
-
 [Atabook](https://rxkx12.atabook.org/) ⊹ [Strawpage](https://rxkx12.straw.page/) ⊹ [Guns.lol](https://guns.lol/rxkx12)
 
 ────────────────────────────────────────
