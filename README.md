@@ -4,9 +4,7 @@
 
 ![](https://komarev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
-1 decor on my tree = 1 belly rub for my puppy, if you don't decor, he will explode from sadness. 
-
-[COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z) ⊹ [COLOR MY TREE](https://colormytree.me/2026/01KBD159AB052A7NRZ5SB62Z0Z)
+Thank you to everyone who wrote a message on my tree, I appreciate it all it was so cute AWWW
 
 [Atabook](https://rxkx12.atabook.org/) ⊹ [Strawpage](https://rxkx12.straw.page/) ⊹ [Guns.lol](https://guns.lol/rxkx12)
 
